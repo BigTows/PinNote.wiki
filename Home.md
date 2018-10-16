@@ -1,0 +1,1 @@
+Hello %userName%, Welcome to PinNote Wiki.
