@@ -6,7 +6,7 @@
 
 ## Настройка
 Откройте "окно инструментов" PinNote (по умолчанию расположенный справа) 
-![](http://pinnote.bigtows.org/example/toolWindow.png)
+![View](http://pinnote.bigtows.org/example/toolWindow.png)
 
 После этого открывается окно браузера для авторизации в сервисе заметок [Evernote](https://evernote.com/intl/ru/)
 
@@ -18,5 +18,9 @@ _Следуйте дальнейшим инструкциям на экране_
 ![](http://pinnote.bigtows.org/example/plusToolWindow.png)
  _Введите название заметки_
 
-TODO уже час ночи...
+## Пример использования
+![Demo](https://pinnote.bigtows.org/example/demo_new.gif)
 
+> Управление:
+> Enter - создание новой задачи или подзадачи
+> Tab - создание подзадачи для задачи
