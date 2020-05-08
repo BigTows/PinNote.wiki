@@ -10,16 +10,16 @@ Open the" tools window" of PinNote (located on the right by default)
 
 This opens a browser window for logging in to the notes service [Evernote](https://evernote.com/intl/ru/)
 
-_ Follow the instructions on the screen_
+_Follow the instructions on the screen_
 
 ## Creating "Target", "Goals", "Notes"
 
 To create a target, click on the "plus sign" on the "tools window" PinNote
 ![](http://pinnote.bigtows.org/example/plusToolWindow.png)
-_ Enter the name of the target
+_Enter the name of the target
 
 ## Usage example
-![Demo] (https://pinnote.bigtows.org/example/demo_new.gif)
+![Demo](https://pinnote.bigtows.org/example/demo_new.gif)
 
 > Control:
 > Enter - create a new task or sub-task;
