@@ -1,3 +1,4 @@
+# [Guide](https://github.com/BigTows/PinNote/wiki/Instruction)
 # Инструкция по использованию
 > Для версии 2.0-beta-3
 
