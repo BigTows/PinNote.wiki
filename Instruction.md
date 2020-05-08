@@ -17,7 +17,7 @@ _Follow the instructions on the screen_
 
 To create a target, click on the "plus sign" on the "tools window" PinNote
 ![](http://pinnote.bigtows.org/example/plusToolWindow.png)
-_Enter the name of the target
+_Enter the name of the target_
 
 ## Usage example
 ![Demo](https://pinnote.bigtows.org/example/demo_new.gif)
