@@ -3,11 +3,11 @@
 > For version 2.0-beta-3
 
 ## Getting started (Installation)
-You can download the plugin via the Marketplace JetBrains Plugins or install it [manually] (https://plugins.jetbrains.com/plugin/11224-pinnote)
+You can download the plugin via the Marketplace JetBrains Plugins or install it [manually](https://plugins.jetbrains.com/plugin/11224-pinnote)
 
 ## Setting up
 Open the" tools window" of PinNote (located on the right by default)
-![View] (http://pinnote.bigtows.org/example/toolWindow.png)
+![View](http://pinnote.bigtows.org/example/toolWindow.png)
 
 This opens a browser window for logging in to the notes service [Evernote](https://evernote.com/intl/ru/)
 
